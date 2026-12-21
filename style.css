@@ -1,0 +1,24 @@
+/* html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+body {
+    background: linear-gradient(45deg, #0d4d78, #4eb8f1, #0ea5e9, #033048);
+} */
+#home {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+#home .tekst {
+    max-width: 450px;
+}
+
+#home img {
+    width: 250px;
+    height: auto;
+    border-radius: 50px; /* Opcionalno: blago zaobljeni rubovi slike */
+}
